@@ -4,11 +4,7 @@
 
 ## 🎯 Overview
 
-Welcome to the Git & GitHub Mastery repository! This is my Handpicked collection for learning Git & GitHub from beginner to advanced levels. Whether you're new to version control or looking to enhance your skills, this repository provides curated content to accelerate your learning journey.
-
-## 📚 Video Resources
-
-Detailed information about the video tutorials can be found in the [Video Resources](./videos/video-list.md) file, including creators, difficulty levels, and topics covered.
+Welcome to the Git & GitHub Mastery repository! This is my Handpicked collection for learning Git & GitHub from beginner to advanced levels. Whether you're new to version control or looking to enhance your skills, this repository provides curated content & resources to accelerate your learning journey.
 
 ## 📋 Repository Structure
 
@@ -21,16 +17,17 @@ git-github-mastery/
 └── README.md
 ```
 
-## 🚀 Getting Started
+## 📚 Video Resources
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/yourusername/git-github-mastery.git
-   ```
+Detailed information about the video tutorials can be found in the [Video Resources](./videos/video-list.md) file, including creators, difficulty levels, and topics covered.
 
-2. Explore the different sections based on your current skill level
-3. Start with beginner resources if you're new to Git
-4. Progress through intermediate and advanced topics as you gain confidence
+
+## 📚 Additional Resources
+
+For more learning resources including interactive platforms, books, and tools, check out the [Learning Resources](./resources/learning-resources.md) section.
+
+---
+
 
 ## 📝 Contributing
 
@@ -42,12 +39,6 @@ Found a great resource or want to add your own tips? Feel free to contribute!
 4. Commit your changes (`git commit -m 'Add amazing resource'`)
 5. Push to the branch (`git push origin feature/amazing-resource`)
 6. Open a Pull Request
-
-## 📚 Additional Resources
-
-For more learning resources including interactive platforms, books, and tools, check out the [Learning Resources](./resources/learning-resources.md) section.
-
----
 
 > "Learn Git, Live Git, Love Git!" 🌱
 
